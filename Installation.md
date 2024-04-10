@@ -7,7 +7,7 @@ La guía de configuración del CH552, pretende dar a conocer la configuración d
 El CH552 es un MCU de núcleo E8051 mejorado, compatible con el conjunto de instrucciones MCS51. Admite una frecuencia de reloj de hasta 24 MHz. Tiene una ROM de memoria de programa de 16K incorporada, iRAM interna de 256 bytes y xRAM interna de 1K byte. Y xRAM admite acceso directo a memoria (DMA). Ademas viene incorporado con  ADC, detección de tecla táctil capacitiva, 3 temporizadores y captura de señal y PWM, 2 UART, SPI, controlador de dispositivo USB y transceptor de velocidad completa y otros módulos funcionales.
 
 
-![systemblockdiagram](/img/systemblockdiagram.png)
+![systemblockdiagram](https://raw.githubusercontent.com/Cesarbautista10/CH552_upackage/main/img/systemblockdiagram.png)
 
 
 **Para mayor información consulte la pagina oficial  WCH**
@@ -17,7 +17,7 @@ El CH552 es un MCU de núcleo E8051 mejorado, compatible con el conjunto de inst
 ## [Ch55xduino en Windows](https://github.com/DeqingSun/ch55xduino/tree/ch55xduino)
 Para configurar el CH552 ya existen proyectos que integran y nos facilitan la configuración del microcontrolador, la API Ch55xduino para Arduino permite hacer uso de familia de MCU USB MCS51. El proyecto mencionado intenta eliminar la dificultad de configurar un entorno de compilación. El sistema mínimo solo requiere un [chip](https://github.com/UNIT-Electronics/CH552-en-Arduino/blob/main/hardware/CH552G%20Basic%20configuration.pdf), 2 condensadores de desacoplamiento y una resistencia pull-up opcional. 
 
-![basic_mount](/img/basic_mount.png)
+![basic_mount](https://raw.githubusercontent.com/Cesarbautista10/CH552_upackage/main/img/basic_mount.png)
 
 **Instalación**
 
